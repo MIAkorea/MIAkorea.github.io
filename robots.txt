@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 네이버 서치어드바이저(Yeti), 구글, 다음 등 모든 검색엔진 크롤링 허용
+Sitemap: https://miakorea.github.io/sitemap.xml
